@@ -28,7 +28,7 @@
 
 (global-set-key (kbd "s-SPC") 'company-complete)
 
-(setq pos-tip-foreground-color "#8D91E2"
+(setq pos-tip-foreground-color "#8B8FE2"
       pos-tip-background-color "#121324")
 
 (define-key company-active-map [escape] 'company-abort)

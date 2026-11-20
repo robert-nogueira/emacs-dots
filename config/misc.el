@@ -114,9 +114,9 @@
   (setq hl-todo-keyword-faces
         '(("TODO"   . "#D4CCFF")
           ("FIXME"  . "#D4CCFF")
-          ("DEBUG"  . "#8D91E2")
+          ("DEBUG"  . "#8B8FE2")
           ("GOTCHA" . "#D4CCFF")
-          ("STUB"   . "#8D91E2"))))
+          ("STUB"   . "#8B8FE2"))))
 
 (provide 'misc)
 ;;; misc.el ends here

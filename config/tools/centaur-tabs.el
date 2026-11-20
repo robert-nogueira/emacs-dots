@@ -50,8 +50,8 @@ to avoid the 'strange line' in TUI."
     ;; Note for me: get default background safely
     (let* ((maybe-bg (face-background 'default frame))
            (bg (if (and maybe-bg (stringp maybe-bg)) maybe-bg nil))
-           (fg "#8D91E2")
-           (unfg "#8D91E2")
+           (fg "#8B8FE2")
+           (unfg "#8B8FE2")
            (modfg "#D4CCFF"))
       ;; Note for me: set header-line/tab-line to avoid strange line
       (set-face-attribute 'header-line frame :background bg :foreground fg)
