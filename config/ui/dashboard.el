@@ -31,7 +31,7 @@
   (dashboard-footer-messages '("vim's cute, but I need more."))
   (dashboard-footer-icon
    (nerd-icons-mdicon "nf-md-coffee" :height 1.0 :v-adjust -0.05))
-  (dashboard-items '((projects . 5) (recents . 5)))
+  (dashboard-items '((projects . 10) (recents . 5)))
   (dashboard-startupify-list
    '(dashboard-insert-newline
      dashboard-insert-newline
@@ -59,6 +59,15 @@
       (dashboard-refresh-buffer)
       (switch-to-buffer dashboard-buffer-name)))
   (add-hook 'after-init-hook #'my/dashboard-maybe-show)
+
+  ;; refresh projects/recent files when switching back into the dashboard,
+  ;; since dashboard-insert-items only runs once at buffer creation
+  (defun my/dashboard-auto-refresh (frame)
+    (dolist (window (window-list frame))
+      (when (eq (window-buffer window) (get-buffer dashboard-buffer-name))
+        (with-selected-window window
+          (dashboard-refresh-buffer)))))
+  (add-hook 'window-buffer-change-functions #'my/dashboard-auto-refresh)
 
   (set-face-attribute 'dashboard-banner-logo-title nil :height 180 :weight 'bold)
   (set-face-foreground 'dashboard-banner-logo-title "#8B8FE2"))

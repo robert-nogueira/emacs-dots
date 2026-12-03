@@ -24,16 +24,6 @@
 ;; Integrate use-package with straight.el
 (straight-use-package 'use-package)
 
-;; Automatic package updates
-(use-package auto-package-update
-  :custom
-  (auto-package-update-interval 7)
-  (auto-package-update-prompt-before-update nil)
-  (auto-package-update-hide-results t)
-  :config
-  (auto-package-update-maybe)
-  (auto-package-update-at-time "21:00"))
-
 ;; General use-package settings
 (setq use-package-always-defer t)
 (setq use-package-always-ensure t)
