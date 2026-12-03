@@ -89,6 +89,20 @@
   :ensure t
   :init
   (global-centered-cursor-mode 1)
+  :config
+  ;; ccm-mwheel-scroll only binds under mouse-wheel-mode being already t
+  ;; at load time (false under emacs --daemon) and matches mouse-4/mouse-5
+  ;; instead of the wheel-up/wheel-down events xterm-mouse-mode produces,
+  ;; so wheel scroll never moved the cursor in a terminal frame. Rebind it
+  ;; here to move point one line per notch, like arrow keys.
+  (defun ccm-wheel-move-cursor (event)
+    (interactive (list last-input-event))
+    (when (region-active-p) (deactivate-mark))
+    (pcase (event-basic-type event)
+      ((or 'wheel-up 'mouse-5) (forward-line -1))
+      ((or 'wheel-down 'mouse-4) (forward-line 1))))
+  (dolist (key '([wheel-up] [wheel-down] [mouse-4] [mouse-5]))
+    (define-key ccm-map key #'ccm-wheel-move-cursor))
   )
 
 (use-package expand-region
