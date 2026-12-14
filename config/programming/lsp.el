@@ -1,4 +1,4 @@
-;;; lsp-config.el --- LSP and related UI configuration
+;;; lsp-config.el --- LSP and related UI configuration  -*- lexical-binding: t; -*-
 ;;; Code:
 
 (use-package lsp-mode
@@ -21,6 +21,12 @@
         lsp-rust-features "all"
         lsp-rust-analyzer-completion-add-call-parenthesis t
         lsp-rust-analyzer-completion-add-call-argument-snippets t)
+
+  ;; lsp-ts-query's default value for lsp-ts-query-parser-install-directories
+  ;; errors with (void-function nil) while lsp--require-packages loads every
+  ;; client alphabetically, aborting before it ever reaches lsp-rust and
+  ;; leaving every language without a backend
+  (setq lsp-client-packages (delete 'lsp-ts-query lsp-client-packages))
 
   )
 
