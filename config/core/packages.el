@@ -1,4 +1,4 @@
-;;; packages.el --- Emacs Packages Setup
+;;; packages.el --- Emacs Packages Setup  -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;; Package configuration using straight.el + use-package
 ;;; Code:
@@ -26,7 +26,6 @@
 
 ;; General use-package settings
 (setq use-package-always-defer t)
-(setq use-package-always-ensure t)
 
 ;; Native compilation settings
 (when (native-comp-available-p)
