@@ -8,8 +8,7 @@
   :config
   (setq elcord-switch-icons t)
   (setq elcord-refresh-rate 5)
-  (setq elcord-buttons '((:label "📂 GitHub"
-				 :url "https://github.com/robert-nogueira")))
+  (setq elcord-buttons '(("github" . "https://github.com/robert-nogueira")))
   (advice-add 'elcord--start-idle :after #'elcord--empty-presence)
   (elcord-mode))
 
