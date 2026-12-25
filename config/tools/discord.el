@@ -9,7 +9,7 @@
   (setq elcord-switch-icons t)
   (setq elcord-refresh-rate 5)
   (setq elcord-buttons '(("github" . "https://github.com/robert-nogueira")))
-  (advice-add 'elcord--start-idle :after #'elcord--empty-presence)
+  (setq elcord-idle-timer nil)
   (elcord-mode))
 
 
