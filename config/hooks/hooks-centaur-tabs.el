@@ -1,4 +1,4 @@
-;;; hooks-centaur-tabs.el --- Centaur Tabs hook configuration
+;;; hooks-centaur-tabs.el --- Centaur Tabs hook configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Enable centaur-tabs-local-mode in dired-mode.

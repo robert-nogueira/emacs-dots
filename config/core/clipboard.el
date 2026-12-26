@@ -1,4 +1,4 @@
-;;; clipboard.el --- System clipboard integration for Emacs
+;;; clipboard.el --- System clipboard integration for Emacs -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file configures Emacs to integrate with the system clipboard,
 ;; supporting both X11 (xclip) and Wayland (wl-clipboard).

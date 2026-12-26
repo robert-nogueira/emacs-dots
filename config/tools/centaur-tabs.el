@@ -1,4 +1,4 @@
-;;; centaur-tabs.el --- Configuration for Centaur Tabs
+;;; centaur-tabs.el --- Configuration for Centaur Tabs -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; Centaur Tabs + fixes for the "line" background in TUI frames (daemon),
 ;; applied per frame and avoiding errors if faces/functions do not exist.

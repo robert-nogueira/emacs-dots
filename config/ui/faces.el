@@ -1,4 +1,4 @@
-;;; faces.el --- Custom face settings for a personalized Emacs UI
+;;; faces.el --- Custom face settings for a personalized Emacs UI -*- lexical-binding: t -*-
 ;;; Commentary:
 
 ;; Define visual styles to match the desired theme and improve readability.

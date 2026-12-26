@@ -1,4 +1,4 @@
-;;; ligatures.el --- Configuration for Ligatures
+;;; ligatures.el --- Configuration for Ligatures -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file configures ligatures in Emacs using the `ligature` package.
 ;; It enables various ligatures for different modes, including programming
@@ -12,7 +12,7 @@
   ;; Enable ligatures in eww-mode if the `variable-pitch` face supports them
   (ligature-set-ligatures 'eww-mode '("ff" "fi" "ffi"))
   ;; Enable all Cascadia Code ligatures in programming modes
-  (ligature-set-ligatures 'prog-mode 
+  (ligature-set-ligatures 'prog-mode
     '("|||>" "<|||" "<==>" "<!--" "####" "~~>" "***" "||=" "||>"
       ":::" "::=" "=:=" "===" "==>" "=!=" "=>>" "=<<" "=/=" "!=="
       "!!." ">=>" ">>=" ">>>" ">>-" ">->" "->>" "-->" "---" "-<<"

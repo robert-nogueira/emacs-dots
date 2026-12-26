@@ -1,4 +1,4 @@
-;;; hooks-diff-hl.el --- Diff-hl hooks configuration
+;;; hooks-diff-hl.el --- Diff-hl hooks configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Configura hooks para diff-hl e integração com magit

@@ -1,4 +1,4 @@
-;;; hooks-lsp-terraform.el --- lsp-terraform hook configuration
+;;; hooks-lsp-terraform.el --- lsp-terraform hook configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Setup lsp-mode with terraform-mode using terraform-ls

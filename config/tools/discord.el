@@ -1,4 +1,4 @@
-;;; discord.el --- Elcord Configuration for Discord Rich Presence
+;;; discord.el --- Elcord Configuration for Discord Rich Presence -*- lexical-binding: t -*-
 
 ;;; Code:
 

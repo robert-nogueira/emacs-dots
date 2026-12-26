@@ -1,4 +1,4 @@
-;;; projectile.el --- Configuration for Projectile
+;;; projectile.el --- Configuration for Projectile -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file configures Projectile, a project management tool
 ;; in Emacs.  It helps to navigate and manage projects efficiently

@@ -1,4 +1,4 @@
-;;; hooks-python.el --- Python mode hook configuration
+;;; hooks-python.el --- Python mode hook configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Setup ligature, company backend, line numbers, and font-lock.

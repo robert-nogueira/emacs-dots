@@ -1,4 +1,4 @@
-;;; flycheck.el --- Flycheck Configuration for Python
+;;; flycheck.el --- Flycheck Configuration for Python -*- lexical-binding: t -*-
 ;;; Commentary:
 
 ;; Configure Flycheck with Ruff and Mypy, ensuring error display works immediately.

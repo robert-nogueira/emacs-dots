@@ -1,4 +1,4 @@
-;;; rust.el --- Rust Development Setup
+;;; rust.el --- Rust Development Setup -*- lexical-binding: t -*-
 
 (when (and (treesit-available-p)
            (not (treesit-language-available-p 'rust)))

@@ -1,4 +1,4 @@
-;;; vertico.el --- Configuration for Vertico
+;;; vertico.el --- Configuration for Vertico -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file configures the Vertico package, which enhances the completion experience
 ;; by providing a better interface for selection.

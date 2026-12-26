@@ -1,4 +1,4 @@
-;;; hooks-treemacs.el --- Treemacs hook configuration
+;;; hooks-treemacs.el --- Treemacs hook configuration -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; Disable line numbers and the mode line only in treemacs-mode.
 ;;; Code:

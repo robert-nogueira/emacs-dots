@@ -1,4 +1,4 @@
-;;; formatting.el --- Code formatting configuration
+;;; formatting.el --- Code formatting configuration -*- lexical-binding: t -*-
 
 (use-package apheleia
   :demand t

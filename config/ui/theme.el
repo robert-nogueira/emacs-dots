@@ -1,4 +1,4 @@
-;;; theme.el --- Configuration for Themes
+;;; theme.el --- Configuration for Themes -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file configures the Rose Pine and Catppuccin themes for Emacs.
 

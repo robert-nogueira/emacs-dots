@@ -1,4 +1,4 @@
-;;; settings.el --- General Emacs settings
+;;; settings.el --- General Emacs settings -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; General configurations to adjust the behavior of Emacs.
 

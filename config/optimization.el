@@ -1,4 +1,4 @@
-;;; optimization.el --- Emacs Performance Tweaks
+;;; optimization.el --- Emacs Performance Tweaks -*- lexical-binding: t -*-
 
 ;;; Code:
 

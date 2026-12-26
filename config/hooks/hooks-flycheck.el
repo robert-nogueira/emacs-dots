@@ -1,4 +1,4 @@
-;;; hooks-dockerfile.el --- Flycheck mode hooks configuration
+;;; hooks-dockerfile.el --- Flycheck mode hooks configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Enable flycheck-inlinde-mode

@@ -1,4 +1,4 @@
-;;; modeline.el --- Doom Modeline Configuration
+;;; modeline.el --- Doom Modeline Configuration -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; Configures doom-modeline with custom height, file name style,
 ;; major mode icons, word count, LSP info, and other preferences.

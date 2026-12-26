@@ -1,4 +1,4 @@
-;;; company.el --- Configuration for Auto Complete
+;;; company.el --- Configuration for Auto Complete -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file configures the Auto Complete package, which provides
 ;; intelligent completion suggestions and customizes the appearance of completion candidates.

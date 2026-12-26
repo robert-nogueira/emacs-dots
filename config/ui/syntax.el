@@ -1,4 +1,4 @@
-;;; syntax.el --- Monochromatic syntax highlighting
+;;; syntax.el --- Monochromatic syntax highlighting -*- lexical-binding: t -*-
 ;;; Commentary:
 
 ;; doom-moonlight's own background and UI palette stay untouched;

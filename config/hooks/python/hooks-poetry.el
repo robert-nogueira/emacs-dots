@@ -1,4 +1,4 @@
-;;; hooks-poetry.el --- Poetry integration for python-mode
+;;; hooks-poetry.el --- Poetry integration for python-mode -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; LSP startup and venv detection for python-mode is handled in

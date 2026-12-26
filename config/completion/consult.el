@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t -*-
 ;; Example configuration for Consult
 (use-package consult
   ;; Replace bindings. Lazily loaded by `use-package'.

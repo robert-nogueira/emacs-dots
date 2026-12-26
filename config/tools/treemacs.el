@@ -1,4 +1,4 @@
-;;; treemacs.el --- Configuration for Treemacs
+;;; treemacs.el --- Configuration for Treemacs -*- lexical-binding: t -*-
 ;;; Code:
 (use-package treemacs
   :ensure t

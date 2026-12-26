@@ -1,4 +1,4 @@
-;;; hooks-lsp-ui.el --- LSP UI hook configuration
+;;; hooks-lsp-ui.el --- LSP UI hook configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Key remaps for lsp-ui and global doc show keybinding.

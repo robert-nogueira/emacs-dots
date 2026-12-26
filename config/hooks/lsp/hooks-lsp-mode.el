@@ -1,4 +1,4 @@
-;;; hooks-lsp.el --- LSP mode hook configuration
+;;; hooks-lsp.el --- LSP mode hook configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Enable LSP in python and dockerfile modes and keybindings.

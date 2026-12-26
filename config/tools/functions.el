@@ -1,4 +1,4 @@
-;;; functions.el --- Custom Functions for Emacs
+;;; functions.el --- Custom Functions for Emacs -*- lexical-binding: t -*-
 ;;; Commentary:
 ;;
 ;; This file provides a collection of custom functions to enhance Emacs

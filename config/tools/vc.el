@@ -1,4 +1,4 @@
-;;; vc.el --- Configuration for Version Control
+;;; vc.el --- Configuration for Version Control -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file configures Magit and diff-hl for version control in Emacs.
 ;; Magit provides an interface for Git, while diff-hl highlights uncommitted

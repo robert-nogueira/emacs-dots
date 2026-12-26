@@ -1,4 +1,4 @@
-;;; terraform.el --- Configuration for Terraform
+;;; terraform.el --- Configuration for Terraform -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file configures Terraform mode in Emacs.
 ;; It provides syntax highlighting, indentation, and hooks

@@ -1,4 +1,4 @@
-;;; keybindings.el --- Custom keybindings for Emacs
+;;; keybindings.el --- Custom keybindings for Emacs -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file contains custom keybindings to enhance the usability of Emacs.
 

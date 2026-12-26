@@ -1,4 +1,4 @@
-;;; now-playing.el --- Display currently playing media in echo area
+;;; now-playing.el --- Display currently playing media in echo area -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file provides a simple utility to show the currently playing media
 ;; (Spotify, YouTube Music, VLC, or any MPRIS-compatible player) in the

@@ -1,4 +1,4 @@
-;;; hooks-dockerfile.el --- Dockerfile mode hooks configuration
+;;; hooks-dockerfile.el --- Dockerfile mode hooks configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Disable aggressive-indent-mode in dockerfile-mode.

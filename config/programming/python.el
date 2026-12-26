@@ -1,4 +1,4 @@
-;;; python.el --- Python Development Setup
+;;; python.el --- Python Development Setup -*- lexical-binding: t -*-
 
 (require 'functions)
 

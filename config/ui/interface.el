@@ -1,4 +1,4 @@
-;;; interface.el --- User Interface Settings
+;;; interface.el --- User Interface Settings -*- lexical-binding: t -*-
 ;;; Commentary:
 
 ;; This file contains configurations for the Emacs user interface

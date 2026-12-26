@@ -1,4 +1,4 @@
-;;; lua.el --- Lua / ComputerCraft configuration
+;;; lua.el --- Lua / ComputerCraft configuration -*- lexical-binding: t -*-
 
 (use-package lua-mode
   :mode "\\.lua\\'"

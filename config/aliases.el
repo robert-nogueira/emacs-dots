@@ -1,4 +1,4 @@
-;;; aliases.el --- Personal Command Aliases
+;;; aliases.el --- Personal Command Aliases -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file contains a lot of command aliases :)
 

@@ -1,4 +1,4 @@
-;;; hooks-vterm.el --- Vterm hook configuration
+;;; hooks-vterm.el --- Vterm hook configuration -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; Disable line numbers and mode line in vterm-mode.
 ;;; Code:

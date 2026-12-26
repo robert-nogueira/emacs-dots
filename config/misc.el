@@ -1,4 +1,4 @@
-;;; misc.el --- Miscellaneous Configurations
+;;; misc.el --- Miscellaneous Configurations -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; This file contains various package configurations that enhance
 ;; the Emacs experience, including utilities for navigation and

@@ -1,4 +1,4 @@
-;;; vterm.el --- Configuration for vterm and multi-vterm
+;;; vterm.el --- Configuration for vterm and multi-vterm -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; Configuration for vterm, vterm-toggle, and multi-vterm with unified keybindings
 

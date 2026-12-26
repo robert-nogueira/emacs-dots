@@ -1,4 +1,4 @@
-;;; hooks-lsp-pyright.el --- lsp-pyright hook configuration
+;;; hooks-lsp-pyright.el --- lsp-pyright hook configuration -*- lexical-binding: t -*-
 
 ;;; Commentary:
 ;; Setup lsp-pyright for python-mode

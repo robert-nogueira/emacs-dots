@@ -1,4 +1,4 @@
-;;; docker.el --- Simple Docker integration
+;;; docker.el --- Simple Docker integration -*- lexical-binding: t -*-
 
 ;;; Code:
 
